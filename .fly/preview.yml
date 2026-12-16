@@ -1,4 +1,4 @@
-build-command: echo 'e2e: failing on purpose' && exit 1
+build-command: npm ci
 services:
   web:
     start: exec npm start
